@@ -1,0 +1,78 @@
+input{
+    width: 350px;
+    height: 50px;
+    border-radius: 10px
+    
+}
+
+input:focus{
+    border-color: blue;
+    border: 3px solid blue;
+    outline: none;
+    background: #efefef;
+    
+}
+input[type=password]{
+    box-shadow: 0px 0px 10px  blue;
+}
+h1{
+    position: relative;
+    top: 110px;
+    left: 25px;
+
+}
+h2{
+    position: relative;
+    top: 5px;
+    left: 25px;
+}
+h2:hover{
+    color: blue;
+}
+button{
+    position: relative;
+    top: 120px;
+    left: 25px;
+    width: 350px;
+    height: 50px;
+    border-color: blue;
+}
+button:hover{
+    border-color: blue;
+    outline: none;
+    background: #4000ff;
+    color:white;
+    border-radius: 5px;
+}
+.input{
+    position: relative;
+    top: 200px;
+    left: 830px;
+    height: 500px;
+    width: 400px;
+    border: solid rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px  rgb(0, 0, 0);
+}
+.input:hover{
+   box-shadow: 0px 0px 25px  blue;
+    border-color: white;
+}
+.un{
+    position: relative;
+    top: 100px;
+    left: 25px;
+    width: 100px;
+    height: 100px;
+}
+
+
+
+.pw{
+    position: relative;
+    top: 100px;
+    left: 25px;
+}
+
+
+
